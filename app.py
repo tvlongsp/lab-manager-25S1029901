@@ -26,7 +26,12 @@ def xem_dang_muon():
 
 
 def tra_thiet_bi(ma_tb, so_ngay_giu):
-    pass
+    for tb in thiet_bi:
+        if tb["ma"] == ma_tb and tb["nguoi_muon"] is not None:
+            tb["nguoi_muon"] = None
+            tb["so_ngay"] = 0
+            return 0
+    return -1
 
 
 if __name__ == "__main__":
